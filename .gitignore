@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Builds and caches
+dist/
+build/
+.cache/
+.vite/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Temporary files
+tmp/
+*.tmp
+
+# Local files
+uploads/
+
+# Lockfiles (optional; keep if you prefer committing lockfiles)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+
